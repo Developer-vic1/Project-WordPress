@@ -1,0 +1,24 @@
+/*
+Theme Name: Zeever
+Description: Zeever is a modern, responsive, and elegant dark style theme template for WordPress fullsite editing and fully compatible with Gutenverse plugin. Zeever’s created especially for Digital Agency, Creative Agency, Online Portfolio, Designer and Freelancer website for companies or individuals that need a beautiful landing page for their business. The templates includes both core version and Gutenverse plugin version, also has core and Gutenverse block patterns ready so you can start mix and match your template parts as you desire. The templates is built ready so you don't need to build it from scratch. We want to make your experience using WordPress fullsite editor more convenient.
+Author:  Jegstudio
+Author URI: https://gutenverse.com
+Theme URI: https://gutenverse.com/themes/zeever/
+Version: 1.2.1
+Stable tag: 1.2.1
+Requires at least: 6.5
+Tested up to: 6.9
+Requires PHP: 7.0
+License: GNU General Public License v3 or later.
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: zeever
+Domain Path: /languages
+Tags: grid-layout,one-column,block-patterns,custom-colors,custom-logo,custom-menu,editor-style,full-site-editing,translation-ready,featured-images
+Copyright: ©  Jegstudio. All rights reserved.
+*/
+
+
+
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container > .block-library-block__reusable-block-container {
+    max-width: 100%;
+}

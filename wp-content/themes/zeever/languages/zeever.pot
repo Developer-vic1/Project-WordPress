@@ -1,0 +1,532 @@
+# Copyright (C) 2026 Jegstudio
+# This file is distributed under the GNU General Public License v3 or later..
+msgid ""
+msgstr ""
+"Project-Id-Version: Zeever 1.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/zeever-gKpfVi7aJ6OX\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-04T03:01:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: zeever\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/class/class-init.php:1616
+msgid "Zeever"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://gutenverse.com/themes/zeever/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+#: inc/class/class-init.php:1617
+msgid "Zeever is a modern, responsive, and elegant dark style theme template for WordPress fullsite editing and fully compatible with Gutenverse plugin. Zeever’s created especially for Digital Agency, Creative Agency, Online Portfolio, Designer and Freelancer website for companies or individuals that need a beautiful landing page for their business. The templates includes both core version and Gutenverse plugin version, also has core and Gutenverse block patterns ready so you can start mix and match your template parts as you desire. The templates is built ready so you don't need to build it from scratch. We want to make your experience using WordPress fullsite editor more convenient."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Jegstudio"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://gutenverse.com"
+msgstr ""
+
+#: inc/class/class-block-patterns.php:57
+msgid "Zeever Core Patterns"
+msgstr ""
+
+#: inc/class/class-block-patterns.php:61
+msgid "Zeever Gutenverse Patterns"
+msgstr ""
+
+#: inc/class/class-block-patterns.php:62
+msgid "Zeever Gutenverse PRO Patterns"
+msgstr ""
+
+#: inc/class/class-init.php:1618
+msgid "Plugin Requirement"
+msgstr ""
+
+#: inc/class/class-init.php:1619
+msgid "This theme require some plugins. Please make sure all the plugin below are installed and activated."
+msgstr ""
+
+#: inc/class/class-init.php:1625
+msgid "Install Gutenverse Plugin"
+msgstr ""
+
+#: inc/class/class-init.php:1626
+msgid "Activate Gutenverse Plugin"
+msgstr ""
+
+#: inc/class/class-init.php:1627
+msgid "Gutenverse Plugin Installed"
+msgstr ""
+
+#: inc/class/class-init.php:1641
+#: inc/class/class-plugin-notice.php:90
+msgid "Gutenverse"
+msgstr ""
+
+#: inc/class/class-init.php:1642
+#: inc/class/class-plugin-notice.php:91
+msgid "GUTENVERSE – GUTENBERG BLOCKS AND WEBSITE BUILDER FOR SITE EDITOR, TEMPLATE LIBRARY, POPUP BUILDER, ADVANCED ANIMATION EFFECTS, COMPLETE FEATURE ECOSYSTEM, 45+ FREE USER-FRIENDLY BLOCKS"
+msgstr ""
+
+#: inc/class/class-init.php:1655
+#: inc/class/class-plugin-notice.php:104
+msgid "Gutenverse Form"
+msgstr ""
+
+#: inc/class/class-init.php:1656
+#: inc/class/class-plugin-notice.php:105
+msgid "GUTENVERSE FORM – FORM BUILDER FOR GUTENBERG BLOCK EDITOR, MULTI-STEP FORMS, CONDITIONAL LOGIC, PAYMENT, CALCULATION, 15+ FREE USER-FRIENDLY FORM BLOCKS"
+msgstr ""
+
+#: inc/class/class-init.php:1668
+#: inc/class/class-plugin-notice.php:117
+msgid "Gutenverse Companion"
+msgstr ""
+
+#: inc/class/class-init.php:1669
+#: inc/class/class-plugin-notice.php:118
+msgid "A companion plugin designed specifically to enhance and extend the functionality of Gutenverse base themes. This plugin integrates seamlessly with the base themes, providing additional features, customization options, and advanced tools to optimize the overall user experience and streamline the development process."
+msgstr ""
+
+#: inc/class/class-init.php:1695
+msgid "Zeever PRO"
+msgstr ""
+
+#: inc/class/class-init.php:1758
+msgid "You don't have any demo activated"
+msgstr ""
+
+#: inc/class/class-init.php:1826
+#: inc/class/class-init.php:1828
+#: inc/class/class-init.php:1829
+msgid "unknown"
+msgstr ""
+
+#: inc/class/class-init.php:1831
+msgid "by"
+msgstr ""
+
+#: inc/class/class-init.php:1853
+#: inc/class/class-init.php:1854
+msgid "Zeever Dashboard"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:347
+msgid "Installing..."
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:387
+msgid "Install Failed, Try Again"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:401
+msgid "Thank you For Installing Zeever Theme"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:403
+msgid "Unlock the full potential of your website with the recommended plugins."
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:405
+msgid "Activate it to explore exclusive extensions, ready-to-use demo templates, and powerful features that make building your site easier and more enjoyable."
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:409
+msgid "Install Recommended Plugins"
+msgstr ""
+
+#: inc/class/class-plugin-notice.php:413
+msgid "Don\\'t refresh the page when installing recommended plugins"
+msgstr ""
+
+#: inc/patterns/zeever-404.php:6
+msgid "404"
+msgstr ""
+
+#: inc/patterns/zeever-about.php:6
+msgid "About"
+msgstr ""
+
+#: inc/patterns/zeever-cta.php:6
+msgid "Call to Action"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-about.php:6
+msgid "Gutenverse About"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-footer-2.php:6
+msgid "Gutenverse Footer 2"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-footer.php:6
+msgid "Gutenverse Footer"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-header.php:6
+msgid "Gutenverse Header"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-hero-404.php:6
+msgid "Gutenverse 404 Hero"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-hero-archive.php:6
+msgid "Gutenverse Archive Hero"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-hero-index.php:6
+msgid "Gutenverse Index Hero"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-hero-page.php:6
+msgid "Gutenverse Page Hero"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-hero-search.php:6
+msgid "Gutenverse Search Hero"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-hero.php:6
+msgid "Gutenverse Hero"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-home-featured.php:6
+msgid "Gutenverse Home Featured"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-home-projects.php:6
+msgid "Gutenverse Home Projects"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-home-services.php:6
+msgid "Gutenverse Home Services"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-single-title.php:6
+msgid "Gutenverse About Title"
+msgstr ""
+
+#: inc/patterns/zeever-gutenverse-testimonials.php:6
+msgid "Gutenverse Testimonials"
+msgstr ""
+
+#: inc/patterns/zeever-hero-title-archive.php:6
+msgid "Archive Hero Title"
+msgstr ""
+
+#: inc/patterns/zeever-hero-title-index.php:6
+msgid "Index Hero Title"
+msgstr ""
+
+#: inc/patterns/zeever-hero-title-search.php:6
+msgid "Search Hero Title"
+msgstr ""
+
+#: inc/patterns/zeever-index-hero.php:6
+msgid "Hero"
+msgstr ""
+
+#: inc/patterns/zeever-index-section.php:6
+msgid "Section"
+msgstr ""
+
+#: inc/patterns/zeever-page-title.php:6
+msgid "Page Title"
+msgstr ""
+
+#: inc/patterns/zeever-services.php:6
+msgid "Services"
+msgstr ""
+
+#: inc/patterns/zeever-single-title.php:6
+msgid "Single Title"
+msgstr ""
+
+#: inc/patterns/zeever-testimonials.php:6
+msgid "Testimonials"
+msgstr ""
+
+#: inc/patterns/zeever-works.php:6
+msgid "Works"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank canvas"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full Width"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Third (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Body Text (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background Soft (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Button Border (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Form (Legacy)"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Text Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Text Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Background Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Background Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Background Tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Accent Hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Border Input"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Text Placeholder"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Black"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent Hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border Input"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background Tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text Placeholder"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Heebo"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XX LARGE"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "HEADING 1"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "HEADING 2"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "HEADING 3"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "HEADING 4"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "HEADING 5"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "HEADING 6"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Gigantic"
+msgstr ""
